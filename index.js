@@ -7,7 +7,7 @@ import cors from 'cors'; // או: const cors = require('cors');
 
 const app = express()
 app.use(cors({
-  origin: process.env.CLIENT_URL || 'http://localhost:5173',
+  origin: process.env.CLIENT_URL || 'https://railway-client-production-558af970.up.railway.app',
   credentials: true
 }))
 app.use(express.json())
